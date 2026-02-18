@@ -1,0 +1,6 @@
+pydal
+fastapi[standard]
+pyjwt
+pytest
+coverage
+argon2-cffi
